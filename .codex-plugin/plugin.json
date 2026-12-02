@@ -1,6 +1,6 @@
 {
   "name": "ai-answer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "See whether AI answers name your business when customers ask: Google's AI Overviews and AI Mode, ChatGPT, Perplexity and Claude. It writes the questions your customers ask, records who each engine names instead, checks your site, profile and listings, and drafts every fix for your yes. Free, no API keys.",
   "author": {
     "name": "psabbagh",

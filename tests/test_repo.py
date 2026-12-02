@@ -62,7 +62,10 @@ class Manifests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         for cmd in ("claude plugin marketplace add psabbagh/ai-answer-skill",
                     "claude plugin install ai-answer@ai-answer-skill",
-                    "claude plugin uninstall ai-answer@ai-answer-skill"):
+                    "claude plugin uninstall ai-answer@ai-answer-skill",
+                    "codex plugin marketplace add psabbagh/ai-answer-skill",
+                    "codex plugin add ai-answer@ai-answer-skill",
+                    "codex plugin remove ai-answer@ai-answer-skill"):
             self.assertIn(cmd, readme)
         self.assertIn("not made, reviewed or endorsed by", readme)
 

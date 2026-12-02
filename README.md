@@ -32,6 +32,18 @@ claude plugin marketplace add psabbagh/ai-answer-skill
 claude plugin install ai-answer@ai-answer-skill
 ```
 
+**In Codex instead.** In your terminal, one at a time:
+
+```bash
+codex plugin marketplace add psabbagh/ai-answer-skill
+```
+
+```bash
+codex plugin add ai-answer@ai-answer-skill
+```
+
+Then start a new Codex session and type `$ai-answer https://your-website.example`.
+
 ## 2. Your first run
 
 In a new session, type:
@@ -90,7 +102,7 @@ Console's "Search generative AI" setting. The report always tells you to check t
 
 ## What it needs
 
-- Claude Code on your own computer.
+- Claude Code or Codex on your own computer.
 - Python 3.9 or newer. The Python that comes with macOS works.
 
 Each run is kept in `~/ai-answer/` (change it with `AI_ANSWER_HOME`).
@@ -102,13 +114,19 @@ Tested on 2026-12-01.
 | Host | What works |
 |---|---|
 | Claude Code | Installs from this repo and loads. The site checks, answer log, report and fixes ran end to end on a real website. |
-| Codex | Not tested yet. |
+| Codex | Installs from this repo with `codex plugin` and starts with `$ai-answer`. The site checks, report and an approved fix ran end to end on a test site. Claude's own search is not there, so the AI answers are the ones you check by hand. |
 | Claude chat (claude.ai), ChatGPT | Not supported: it reads your site and changes files on your computer. |
 
 ## Uninstall
 
 ```bash
 claude plugin uninstall ai-answer@ai-answer-skill
+```
+
+In Codex:
+
+```bash
+codex plugin remove ai-answer@ai-answer-skill
 ```
 
 ## For developers
