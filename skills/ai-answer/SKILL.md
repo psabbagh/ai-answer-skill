@@ -185,7 +185,9 @@ stronger. Never claim the fixes caused it.
 
 ## Hosts
 
-Claude Code (CLI and desktop app) runs all of it. In a host without sub-agents, run the checks one
-after another; without web search, the by-hand engines stand in for Claude's search. Codex is not
-tested yet. The Claude apps and ChatGPT are not supported: the crawl and the folder fixes need this
-computer.
+Claude Code (CLI and desktop app) and Codex run all of it (both tested 2026-12-01). In Codex the
+skill starts with `$ai-answer`, and `$ARGUMENTS` is whatever follows it. In a host without
+sub-agents, run the checks one after another. Claude's own search exists only in Claude Code: in
+Codex, or any host without it, the answer log comes from the by-hand engines alone, and the host's
+own web search is research, never recorded as any engine's answer. The Claude apps and ChatGPT are
+not supported: the crawl and the folder fixes need this computer.
